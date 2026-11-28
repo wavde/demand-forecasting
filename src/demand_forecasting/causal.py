@@ -1,7 +1,7 @@
 """A small causal/uplift bonus: recover a promotion's effect with difference-in-differences.
 
 The public dataset has no labelled promotion, so we *simulate* a known multiplicative
-uplift on a treated set of stores and then recover it — the same recover-the-truth
+uplift on a treated set of stores and then recover it. That's the same recover-the-truth
 discipline used across the other case-study repos.
 
 We build a synthetic multi-store panel from the real demand *shape*: every store shares
