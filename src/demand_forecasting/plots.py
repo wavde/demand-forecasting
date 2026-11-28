@@ -74,7 +74,7 @@ def plot_eda(series: pd.Series) -> Path:
     axes[1, 1].hist(series.values, bins=40, color=_GREY)
     axes[1, 1].set_title("Distribution of daily units")
 
-    fig.suptitle("Online Retail II — exploratory view", fontweight="bold")
+    fig.suptitle("Online Retail II: exploratory view", fontweight="bold")
     return _save(fig, "eda.png")
 
 
@@ -95,7 +95,7 @@ def plot_forecast(
     ax.plot(actual.index, mean, color=_ORANGE, lw=1.8, label="forecast")
     if lower is not None and upper is not None:
         ax.fill_between(actual.index, lower, upper, color=_ORANGE, alpha=0.2, label="80% PI")
-    ax.set_title("Forecast vs actual — held-out test window")
+    ax.set_title("Forecast vs actual, held-out test window")
     ax.legend()
     return _save(fig, name)
 
@@ -205,7 +205,7 @@ def plot_pretrained_comparison(
     ax.legend(fontsize=8)
 
     fig.suptitle(
-        "Zero-shot Chronos-Bolt vs SARIMA — same rolling-origin folds, 28-day horizon",
+        "Zero-shot Chronos-Bolt vs SARIMA (same rolling-origin folds, 28-day horizon)",
         fontweight="bold",
     )
     return _save(fig, name)

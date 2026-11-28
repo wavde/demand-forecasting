@@ -1,7 +1,7 @@
 # data/
 
-This directory is intentionally (almost) empty. Raw and processed data are **not**
-committed — they are downloaded and built at runtime.
+This directory is intentionally (almost) empty. Raw and processed data are not
+committed. They are downloaded and built at runtime.
 
 Running `python run.py` (or `make data`) will:
 
