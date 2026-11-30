@@ -8,7 +8,7 @@
 
 ![CI](https://github.com/wavde/demand-forecasting/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
-![Python](https://img.shields.io/badge/python-3.10%E2%80%933.12-blue.svg)
+![Python](https://img.shields.io/badge/python-3.10--3.12-blue.svg)
 
 ## TL;DR
 
@@ -170,7 +170,7 @@ The first run downloads the model weights (~190 MB) from Hugging Face, pinned to
 fixed commit in `pretrained.py`. The full comparison takes about 8 minutes on a laptop CPU, most of it the SARIMA order search.
 
 ```bash
-pytest -q        # 47 tests: metrics, feature leakage, baselines, backtest, DiD, data, models, pretrained wrapper, smoke harness
+pytest -q        # 55 tests: metrics, feature leakage, baselines, backtest, DiD, data, models, pretrained wrapper, smoke harness, README consistency
 ruff check .     # lint
 make smoke       # both pipelines end to end on synthetic data, outputs to a temp dir
 ```
